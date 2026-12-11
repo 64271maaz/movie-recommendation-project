@@ -11,10 +11,10 @@ st.set_page_config(page_title="Analytics Dashboard", page_icon="📊", layout="w
 
 @st.cache_data(show_spinner="Loading ratings. The first time may take 20 to 30 seconds...")
 def load_ratings():
-    return pd.read_csv(
-        PROCESSED / "ratings_merged.csv",
-        usecols=["user_id", "movie_id", "rating", "clean_title", "genres", "gender", "age_group"],
-    )
+    ratings = pd.read_csv(PROCESSED / "ratings_slim.csv")
+    movies = pd.read_csv(PROCESSED / "movies_clean.csv", usecols=["movie_id", "clean_title", "genres"])
+    users = pd.read_csv(PROCESSED / "users_clean.csv")
+    return ratings.merge(movies, on="movie_id", how="left").merge(users, on="user_id", how="left")
 
 
 ratings = load_ratings()

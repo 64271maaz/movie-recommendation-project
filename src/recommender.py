@@ -14,7 +14,7 @@ class MovieRecommender:
     def __init__(self):
         self.movies = pd.read_csv(PROCESSED / "movies_clean.csv")
         ratings = pd.read_csv(
-            PROCESSED / "ratings_merged.csv",
+            PROCESSED / "ratings_slim.csv",
             usecols=["user_id", "movie_id", "rating"],
         )
 
