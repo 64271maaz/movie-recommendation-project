@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (too large or can be regenerated)
+data/raw/
+data/processed/ratings_merged.csv
+
+# OS files
+.DS_Store
+Thumbs.db

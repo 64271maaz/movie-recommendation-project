@@ -1,0 +1,7 @@
+model,Precision@10,Recall@10,RMSE,MAE
+Collaborative (item-item),0.0,0.0,1.0002,0.7959
+Content-based (genres),0.0257,0.0186,,
+Movie average (baseline),,,0.9774,0.7809
+Popularity (baseline),0.1462,0.0875,,
+User average (baseline),,,1.034,0.8283
+Collaborative (mean-centered),0.04633294528521537,0.014022547635289777,0.8896667356130261,0.7001250385695383

@@ -1,0 +1,6 @@
+cluster,movie_count,avg_rating,avg_rating_count,top_genres
+0,213,3.167539188914535,378.23474178403757,"Children's, Comedy, Animation"
+1,639,3.2458047138053248,510.0078247261346,"Action, Thriller, Sci-Fi"
+2,856,3.5912576625315396,345.7815420560748,"Drama, Romance, Comedy"
+3,756,3.182067520109786,337.3187830687831,"Comedy, Horror, Romance"
+4,50,3.5717975016546912,407.56,"Western, Comedy, Drama"
